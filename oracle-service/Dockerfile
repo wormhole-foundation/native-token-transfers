@@ -6,7 +6,7 @@
 #   docker build -f oracle-service/Dockerfile -t ntt-oracle-service:latest .
 
 # Build stage — compile TS to dual CJS+ESM, drop dev deps.
-FROM node:20-alpine AS builder
+FROM node:24.23.0-alpine3.25@sha256:c20202e30389495313c0525dea9595a486ff2b09dda6bdf40bf95706e2498a54 AS builder
 WORKDIR /app
 
 # The workspace's tsconfigs extend the repo-root tsconfigs at `../tsconfig.*.json`.
@@ -24,8 +24,14 @@ RUN npm prune --omit=dev
 
 
 # Runtime stage — minimal image, non-root user, heartbeat healthcheck.
-FROM node:20-alpine AS runtime
+FROM node:24.23.0-alpine3.25@sha256:c20202e30389495313c0525dea9595a486ff2b09dda6bdf40bf95706e2498a54 AS runtime
 WORKDIR /app
+
+# npm, corepack and yarn are not needed at runtime and bundle their own vulnerable deps.
+RUN apk upgrade --no-cache \
+ && rm -rf /usr/local/lib/node_modules/npm /usr/local/lib/node_modules/corepack \
+           /usr/local/bin/npm /usr/local/bin/npx /usr/local/bin/corepack \
+           /opt/yarn-* /usr/local/bin/yarn /usr/local/bin/yarnpkg
 
 # Non-root user for least-privilege execution.
 RUN addgroup -S oracle && adduser -S oracle -G oracle -h /app

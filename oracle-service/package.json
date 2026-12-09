@@ -39,7 +39,7 @@
     "prettier": "prettier --write ./src ./__tests__"
   },
   "dependencies": {
-    "ethers": "^6.5.1"
+    "ethers": "^6.17.0"
   },
   "devDependencies": {
     "@types/jest": "^29.5.12",
@@ -48,5 +48,10 @@
     "ts-jest": "^29.1.2",
     "tsx": "^4.7.2",
     "typescript": "^5.1.1"
+  },
+  "overrides": {
+    "ethers": {
+      "ws": "^8.23.1"
+    }
   }
 }
