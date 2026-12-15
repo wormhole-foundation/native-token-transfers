@@ -5,8 +5,8 @@
     "": {
       "name": "ntt",
       "dependencies": {
-        "@wormhole-foundation/sdk-sui": "6.1.6",
-        "@wormhole-foundation/sdk-sui-core": "6.1.6",
+        "@wormhole-foundation/sdk-sui": "6.2.0",
+        "@wormhole-foundation/sdk-sui-core": "6.2.0",
       },
       "devDependencies": {
         "@mysten/sui": "^2.17.0",
@@ -15,7 +15,7 @@
         "@solana/web3.js": "^1.95.8",
         "@types/jest": "^29.5.12",
         "@types/node": "^20.12.2",
-        "@wormhole-foundation/sdk": "6.1.6",
+        "@wormhole-foundation/sdk": "6.2.0",
         "@wormhole-foundation/wormchain-sdk": "^0.0.1",
         "ethers": "^6.5.1",
         "prettier": "3.6.2",
@@ -57,25 +57,25 @@
         "typechain": "^8.3.2",
       },
       "peerDependencies": {
-        "@wormhole-foundation/sdk-base": "6.1.6",
-        "@wormhole-foundation/sdk-definitions": "6.1.6",
-        "@wormhole-foundation/sdk-evm": "6.1.6",
-        "@wormhole-foundation/sdk-evm-core": "6.1.6",
+        "@wormhole-foundation/sdk-base": "6.2.0",
+        "@wormhole-foundation/sdk-definitions": "6.2.0",
+        "@wormhole-foundation/sdk-evm": "6.2.0",
+        "@wormhole-foundation/sdk-evm-core": "6.2.0",
       },
     },
     "sdk/definitions": {
       "name": "@wormhole-foundation/sdk-definitions-ntt",
       "version": "1.0.0",
       "peerDependencies": {
-        "@wormhole-foundation/sdk-base": "6.1.6",
-        "@wormhole-foundation/sdk-definitions": "6.1.6",
+        "@wormhole-foundation/sdk-base": "6.2.0",
+        "@wormhole-foundation/sdk-definitions": "6.2.0",
       },
     },
     "sdk/examples": {
       "name": "@wormhole-foundation/sdk-examples-ntt",
       "version": "1.0.0",
       "dependencies": {
-        "@wormhole-foundation/sdk": "6.1.6",
+        "@wormhole-foundation/sdk": "6.2.0",
         "@wormhole-foundation/sdk-definitions-ntt": "1.0.0",
         "@wormhole-foundation/sdk-evm-ntt": "1.0.0",
         "@wormhole-foundation/sdk-route-ntt": "1.0.0",
@@ -103,7 +103,7 @@
         "ts-node": "^10.9.2",
       },
       "peerDependencies": {
-        "@wormhole-foundation/sdk-connect": "6.1.6",
+        "@wormhole-foundation/sdk-connect": "6.2.0",
         "axios": "^1.9.0",
       },
     },
@@ -126,10 +126,10 @@
         "tsx": "^4.7.2",
       },
       "peerDependencies": {
-        "@wormhole-foundation/sdk-base": "6.1.6",
-        "@wormhole-foundation/sdk-definitions": "6.1.6",
-        "@wormhole-foundation/sdk-solana": "6.1.6",
-        "@wormhole-foundation/sdk-solana-core": "6.1.6",
+        "@wormhole-foundation/sdk-base": "6.2.0",
+        "@wormhole-foundation/sdk-definitions": "6.2.0",
+        "@wormhole-foundation/sdk-solana": "6.2.0",
+        "@wormhole-foundation/sdk-solana-core": "6.2.0",
       },
     },
     "sui/ts": {
@@ -140,10 +140,10 @@
         "@wormhole-foundation/sdk-definitions-ntt": "1.0.0",
       },
       "peerDependencies": {
-        "@wormhole-foundation/sdk-base": "6.1.6",
-        "@wormhole-foundation/sdk-definitions": "6.1.6",
-        "@wormhole-foundation/sdk-sui": "6.1.6",
-        "@wormhole-foundation/sdk-sui-core": "6.1.6",
+        "@wormhole-foundation/sdk-base": "6.2.0",
+        "@wormhole-foundation/sdk-definitions": "6.2.0",
+        "@wormhole-foundation/sdk-sui": "6.2.0",
+        "@wormhole-foundation/sdk-sui-core": "6.2.0",
       },
     },
     "xrpl/ts": {
@@ -154,16 +154,16 @@
         "xrpl": "^4.6.0",
       },
       "peerDependencies": {
-        "@wormhole-foundation/sdk-base": "6.1.6",
-        "@wormhole-foundation/sdk-definitions": "6.1.6",
-        "@wormhole-foundation/sdk-xrpl": "6.1.6",
+        "@wormhole-foundation/sdk-base": "6.2.0",
+        "@wormhole-foundation/sdk-definitions": "6.2.0",
+        "@wormhole-foundation/sdk-xrpl": "6.2.0",
       },
     },
   },
   "overrides": {
     "@types/jest": "^29.5.12",
-    "@wormhole-foundation/sdk-sui": "6.1.6",
-    "@wormhole-foundation/sdk-sui-core": "6.1.6",
+    "@wormhole-foundation/sdk-sui": "6.2.0",
+    "@wormhole-foundation/sdk-sui-core": "6.2.0",
   },
   "packages": {
     "@0no-co/graphql.web": ["@0no-co/graphql.web@1.2.0", "", { "peerDependencies": { "graphql": "^14.0.0 || ^15.0.0 || ^16.0.0" }, "optionalPeers": ["graphql"] }, "sha512-/1iHy9TTr63gE1YcR5idjx8UREz1s0kFhydf3bBLCXyqjhkIc6igAzTOx3zPifCwFR87tsh/4Pa9cNts6d2otw=="],
@@ -618,7 +618,7 @@
 
     "@types/bn.js": ["@types/bn.js@5.2.0", "", { "dependencies": { "@types/node": "*" } }, "sha512-DLbJ1BPqxvQhIGbeu8VbUC1DiAiahHtAYvA0ZEAa4P31F7IaArc8z3C3BRQdWX4mtLQuABG4yzp76ZrS02Ui1Q=="],
 
-    "@types/bun": ["@types/bun@1.4.4", "", { "dependencies": { "bun-types": "1.4.4" } }, "sha512-9wkRDXUXK124pEnAutE6n/l18j+i9GC5IAHK8TmX/2nlySETmky0OU6yL5U8pW1AoKh++AN9auDCr647BfurjQ=="],
+    "@types/bun": ["@types/bun@1.4.5", "", { "dependencies": { "bun-types": "1.4.5" } }, "sha512-DpgwNI9z0L1S0gtb45QLCWgwCUcMLnsHYMJHQvpNj7erGiCGBvpggltAIeARrtobNMKMuy0UP7i56tKKgwFs/Q=="],
 
     "@types/cacheable-request": ["@types/cacheable-request@6.0.3", "", { "dependencies": { "@types/http-cache-semantics": "*", "@types/keyv": "^3.1.4", "@types/node": "*", "@types/responselike": "^1.0.0" } }, "sha512-IQ3EbTzGxIigb1I3qPZc1rWJnH0BmSKv5QYTalEwweFvyBDLSAe24zP0le/hyi7ecGfZVlIVAg4BZqb8WBwKqw=="],
 
@@ -696,85 +696,85 @@
 
     "@wormhole-foundation/ntt-cli": ["@wormhole-foundation/ntt-cli@workspace:cli"],
 
-    "@wormhole-foundation/sdk": ["@wormhole-foundation/sdk@6.1.6", "", { "dependencies": { "@wormhole-foundation/sdk-algorand": "6.1.6", "@wormhole-foundation/sdk-algorand-core": "6.1.6", "@wormhole-foundation/sdk-algorand-tokenbridge": "6.1.6", "@wormhole-foundation/sdk-aptos": "6.1.6", "@wormhole-foundation/sdk-aptos-cctp": "6.1.6", "@wormhole-foundation/sdk-aptos-core": "6.1.6", "@wormhole-foundation/sdk-aptos-tokenbridge": "6.1.6", "@wormhole-foundation/sdk-base": "6.1.6", "@wormhole-foundation/sdk-btc": "6.1.6", "@wormhole-foundation/sdk-connect": "6.1.6", "@wormhole-foundation/sdk-cosmwasm": "6.1.6", "@wormhole-foundation/sdk-cosmwasm-core": "6.1.6", "@wormhole-foundation/sdk-cosmwasm-ibc": "6.1.6", "@wormhole-foundation/sdk-cosmwasm-tokenbridge": "6.1.6", "@wormhole-foundation/sdk-definitions": "6.1.6", "@wormhole-foundation/sdk-evm": "6.1.6", "@wormhole-foundation/sdk-evm-cctp": "6.1.6", "@wormhole-foundation/sdk-evm-core": "6.1.6", "@wormhole-foundation/sdk-evm-portico": "6.1.6", "@wormhole-foundation/sdk-evm-tbtc": "6.1.6", "@wormhole-foundation/sdk-evm-tokenbridge": "6.1.6", "@wormhole-foundation/sdk-solana": "6.1.6", "@wormhole-foundation/sdk-solana-cctp": "6.1.6", "@wormhole-foundation/sdk-solana-core": "6.1.6", "@wormhole-foundation/sdk-solana-tbtc": "6.1.6", "@wormhole-foundation/sdk-solana-tokenbridge": "6.1.6", "@wormhole-foundation/sdk-stacks": "6.1.6", "@wormhole-foundation/sdk-stacks-core": "6.1.6", "@wormhole-foundation/sdk-sui": "6.1.6", "@wormhole-foundation/sdk-sui-cctp": "6.1.6", "@wormhole-foundation/sdk-sui-core": "6.1.6", "@wormhole-foundation/sdk-sui-tokenbridge": "6.1.6", "@wormhole-foundation/sdk-xrpl": "6.1.6" } }, "sha512-WBr8ZMqDGCPuQQ9ar2RTn3GElC12vTcXPyEADj1Yl+iwROdHGiGFkd/9QEbt+fDvIRt7vXHxbP03eL5JECUJ+w=="],
+    "@wormhole-foundation/sdk": ["@wormhole-foundation/sdk@6.2.0", "", { "dependencies": { "@wormhole-foundation/sdk-algorand": "6.2.0", "@wormhole-foundation/sdk-algorand-core": "6.2.0", "@wormhole-foundation/sdk-algorand-tokenbridge": "6.2.0", "@wormhole-foundation/sdk-aptos": "6.2.0", "@wormhole-foundation/sdk-aptos-cctp": "6.2.0", "@wormhole-foundation/sdk-aptos-core": "6.2.0", "@wormhole-foundation/sdk-aptos-tokenbridge": "6.2.0", "@wormhole-foundation/sdk-base": "6.2.0", "@wormhole-foundation/sdk-btc": "6.2.0", "@wormhole-foundation/sdk-connect": "6.2.0", "@wormhole-foundation/sdk-cosmwasm": "6.2.0", "@wormhole-foundation/sdk-cosmwasm-core": "6.2.0", "@wormhole-foundation/sdk-cosmwasm-ibc": "6.2.0", "@wormhole-foundation/sdk-cosmwasm-tokenbridge": "6.2.0", "@wormhole-foundation/sdk-definitions": "6.2.0", "@wormhole-foundation/sdk-evm": "6.2.0", "@wormhole-foundation/sdk-evm-cctp": "6.2.0", "@wormhole-foundation/sdk-evm-core": "6.2.0", "@wormhole-foundation/sdk-evm-portico": "6.2.0", "@wormhole-foundation/sdk-evm-tbtc": "6.2.0", "@wormhole-foundation/sdk-evm-tokenbridge": "6.2.0", "@wormhole-foundation/sdk-solana": "6.2.0", "@wormhole-foundation/sdk-solana-cctp": "6.2.0", "@wormhole-foundation/sdk-solana-core": "6.2.0", "@wormhole-foundation/sdk-solana-tbtc": "6.2.0", "@wormhole-foundation/sdk-solana-tokenbridge": "6.2.0", "@wormhole-foundation/sdk-stacks": "6.2.0", "@wormhole-foundation/sdk-stacks-core": "6.2.0", "@wormhole-foundation/sdk-sui": "6.2.0", "@wormhole-foundation/sdk-sui-cctp": "6.2.0", "@wormhole-foundation/sdk-sui-core": "6.2.0", "@wormhole-foundation/sdk-sui-tokenbridge": "6.2.0", "@wormhole-foundation/sdk-xrpl": "6.2.0" } }, "sha512-NVkJ8HryFyMSCwyRVnQuhk8L2VNE0OYOpEq2Ual9SblsFy36DQR9ec0thLDpNH7urXi1kDvutZzHqO3q2RTpKA=="],
 
-    "@wormhole-foundation/sdk-algorand": ["@wormhole-foundation/sdk-algorand@6.1.6", "", { "dependencies": { "@wormhole-foundation/sdk-connect": "6.1.6", "algosdk": "2.7.0" } }, "sha512-8g1GgOksdFcKY9X8kRv3wsBMtTrlWC17MGM5zG5DD32UhHml07dQ3kE7P/LPhvcYNdeTb4pC3EZgfA9R8PYvEw=="],
+    "@wormhole-foundation/sdk-algorand": ["@wormhole-foundation/sdk-algorand@6.2.0", "", { "dependencies": { "@wormhole-foundation/sdk-connect": "6.2.0", "algosdk": "2.7.0" } }, "sha512-XiTT/r44ZWuBq+FmpXBu1g5Dw8zLmE8brGWFDWAk8l5byNuX3uMhC3YLSX7pSshtWbpFHeQsj211tlqCZhkHNA=="],
 
-    "@wormhole-foundation/sdk-algorand-core": ["@wormhole-foundation/sdk-algorand-core@6.1.6", "", { "dependencies": { "@wormhole-foundation/sdk-algorand": "6.1.6", "@wormhole-foundation/sdk-connect": "6.1.6" } }, "sha512-bQr2RjcPz9CFR5ZZaj1JizKMjt4VLNvBxtWovKo7O0lYgsQ0r7gP8FcpR68CR+HS1TTYVvYovvW9y1dkqff/3A=="],
+    "@wormhole-foundation/sdk-algorand-core": ["@wormhole-foundation/sdk-algorand-core@6.2.0", "", { "dependencies": { "@wormhole-foundation/sdk-algorand": "6.2.0", "@wormhole-foundation/sdk-connect": "6.2.0" } }, "sha512-IHtqoyvDf7AoNBeznOx7FI9U3VfXIVoTtLfaTUD/ta4q8bkcYv2df5seaHn3g0yF1UZS9q/7BD+JjCAIfg0wfw=="],
 
-    "@wormhole-foundation/sdk-algorand-tokenbridge": ["@wormhole-foundation/sdk-algorand-tokenbridge@6.1.6", "", { "dependencies": { "@wormhole-foundation/sdk-algorand": "6.1.6", "@wormhole-foundation/sdk-algorand-core": "6.1.6", "@wormhole-foundation/sdk-connect": "6.1.6" } }, "sha512-fNO1R8fc6liO7UM0ZqStbX2+TytzWUBu4YNaEGeDAy9hmYGwymUBz+V3eKRx8ZmbWQ44AsRNR2AvCJKNE4vnqA=="],
+    "@wormhole-foundation/sdk-algorand-tokenbridge": ["@wormhole-foundation/sdk-algorand-tokenbridge@6.2.0", "", { "dependencies": { "@wormhole-foundation/sdk-algorand": "6.2.0", "@wormhole-foundation/sdk-algorand-core": "6.2.0", "@wormhole-foundation/sdk-connect": "6.2.0" } }, "sha512-QGZDDd8yUyIpYWLvDWLhTeA6BLdZa4gOC4T5Kx5XlDpQsEeDP1ppXVySiH9gfyxXzmJgyKOURWpGcjCyVyHq6Q=="],
 
-    "@wormhole-foundation/sdk-aptos": ["@wormhole-foundation/sdk-aptos@6.1.6", "", { "dependencies": { "@aptos-labs/ts-sdk": "^2.0.0", "@wormhole-foundation/sdk-connect": "6.1.6" } }, "sha512-9vxd8EqkPbLLr9b5oomkpAwxxtSJRU0J0xVXtQYJjqAs5z/L0j8cGFv1VM7pfSUSl+D9PdySvfW33BseZP7saw=="],
+    "@wormhole-foundation/sdk-aptos": ["@wormhole-foundation/sdk-aptos@6.2.0", "", { "dependencies": { "@aptos-labs/ts-sdk": "^2.0.0", "@wormhole-foundation/sdk-connect": "6.2.0" } }, "sha512-gWqziaHZ35s6XgLF/N/M6YmWXoICjfCwaena9fcYHnBALrAkYHIwTW/nZie5W0Rn/a78Q2tbbGxsNKAs9nhHHg=="],
 
-    "@wormhole-foundation/sdk-aptos-cctp": ["@wormhole-foundation/sdk-aptos-cctp@6.1.6", "", { "dependencies": { "@aptos-labs/ts-sdk": "^2.0.0", "@wormhole-foundation/sdk-aptos": "6.1.6", "@wormhole-foundation/sdk-connect": "6.1.6" } }, "sha512-JOF8FGEAFJxugbANxW4DmR28nKDumP7clIFqmGfLBvqkJj01h7N6yIEA1VvHMbnzEI8oyFbta/Q3JOsrBrllzA=="],
+    "@wormhole-foundation/sdk-aptos-cctp": ["@wormhole-foundation/sdk-aptos-cctp@6.2.0", "", { "dependencies": { "@aptos-labs/ts-sdk": "^2.0.0", "@wormhole-foundation/sdk-aptos": "6.2.0", "@wormhole-foundation/sdk-connect": "6.2.0" } }, "sha512-4zCeTz505K570t7RoLpvvEcTfnfIki3YuqD4j0smAAMdT44yH0szFYvxQ5D7Q0X4kY+0NDzJpJgVa/Ks0XLpRw=="],
 
-    "@wormhole-foundation/sdk-aptos-core": ["@wormhole-foundation/sdk-aptos-core@6.1.6", "", { "dependencies": { "@wormhole-foundation/sdk-aptos": "6.1.6", "@wormhole-foundation/sdk-connect": "6.1.6" } }, "sha512-d0v3gnrbNCjw4GKxQx0rA2qiO/eViIAaa0Op4ZiIEdLtcir8XTjjSE0RPqmvDuEVMxWXy+PatAfj1ZHipMpp7w=="],
+    "@wormhole-foundation/sdk-aptos-core": ["@wormhole-foundation/sdk-aptos-core@6.2.0", "", { "dependencies": { "@wormhole-foundation/sdk-aptos": "6.2.0", "@wormhole-foundation/sdk-connect": "6.2.0" } }, "sha512-81qN6l3jVjw6zxH37ukCSOlsZ7WaKXGuaMW7YBLma42WzzsE7r+IOhV4dZgK4QvYbzDfZHsMD+3RS42Vw1Q4Ww=="],
 
-    "@wormhole-foundation/sdk-aptos-tokenbridge": ["@wormhole-foundation/sdk-aptos-tokenbridge@6.1.6", "", { "dependencies": { "@wormhole-foundation/sdk-aptos": "6.1.6", "@wormhole-foundation/sdk-connect": "6.1.6" } }, "sha512-Dbb1NXiyiXkqMH4VAcjKIw6cN04DbyBKhSE+UswXuKX0MhNuT9WzWd7DnZyD4EsvneXNUszahdK/SjbSdM14zg=="],
+    "@wormhole-foundation/sdk-aptos-tokenbridge": ["@wormhole-foundation/sdk-aptos-tokenbridge@6.2.0", "", { "dependencies": { "@wormhole-foundation/sdk-aptos": "6.2.0", "@wormhole-foundation/sdk-connect": "6.2.0" } }, "sha512-MTc3NMif9e9NV4Z5jBBL69yC8Go61NfDvj41KXCreBxsIwaaSX/HNJw012neArBoKqFfgG+XeD8kiGhz2F/Vew=="],
 
-    "@wormhole-foundation/sdk-base": ["@wormhole-foundation/sdk-base@6.1.6", "", { "dependencies": { "@scure/base": "^1.1.3", "binary-layout": "^1.0.3" } }, "sha512-d+QCseTjQXt9msKpDlDVSlcK1ZeW80OSNtNil6nJIvn3ygoTe4/aaS0Yn8ma+FcFnvON4MgNG0p7r4p9OmNn5Q=="],
+    "@wormhole-foundation/sdk-base": ["@wormhole-foundation/sdk-base@6.2.0", "", { "dependencies": { "@scure/base": "^1.1.3", "binary-layout": "^1.0.3" } }, "sha512-QLtMaEsTJI1Wc5fjiztMsVDM3ClgUxBS51xT1TjjGxYbyV7YJ+9wVBM1ewSt6Xbf3n33QTUd2M5qQRRaYUMZDw=="],
 
-    "@wormhole-foundation/sdk-btc": ["@wormhole-foundation/sdk-btc@6.1.6", "", { "dependencies": { "@wormhole-foundation/sdk-connect": "6.1.6" } }, "sha512-M3n1Av9YAq+F3J/zo/08wufswZuUT9WY5AiZW8ONRxDEXkw17NZNDaHtQ25cVI138Pm9BIw8fzM3IoAktTzaPw=="],
+    "@wormhole-foundation/sdk-btc": ["@wormhole-foundation/sdk-btc@6.2.0", "", { "dependencies": { "@wormhole-foundation/sdk-connect": "6.2.0" } }, "sha512-te2dpZiD3rKYl6pbkcgMdvO8dulrpY1Ut2r0RKWrq1MPkKzcKbdGdBUvRvq3CWsUHnWLuzgh/+loL5xtNVTryw=="],
 
-    "@wormhole-foundation/sdk-connect": ["@wormhole-foundation/sdk-connect@6.1.6", "", { "dependencies": { "@wormhole-foundation/sdk-base": "6.1.6", "@wormhole-foundation/sdk-definitions": "6.1.6", "axios": "^1.4.0" } }, "sha512-oQHUwt8TERUYunYb5ggMBJsPCX7bUSI4V/QPKoWKcKsebWgpPYbVlAfRXTjhv7iUjIgow2E8YXmvU9hP3LDJFw=="],
+    "@wormhole-foundation/sdk-connect": ["@wormhole-foundation/sdk-connect@6.2.0", "", { "dependencies": { "@wormhole-foundation/sdk-base": "6.2.0", "@wormhole-foundation/sdk-definitions": "6.2.0", "axios": "^1.4.0" } }, "sha512-AjCIpnLctWk1AxqTB+tKvVtis36K0BYrdD1ewD+gHiVbAZaNFkQypsEF+/CAl6AUJo0RiBuxDAbfVlLSLdMWoQ=="],
 
-    "@wormhole-foundation/sdk-cosmwasm": ["@wormhole-foundation/sdk-cosmwasm@6.1.6", "", { "dependencies": { "@cosmjs/cosmwasm-stargate": "^0.32.0", "@cosmjs/proto-signing": "^0.32.0", "@cosmjs/stargate": "^0.32.0", "@injectivelabs/sdk-ts": "^1.14.13-beta.2", "@wormhole-foundation/sdk-connect": "6.1.6", "cosmjs-types": "^0.9.0" } }, "sha512-gCZG/BJjGhTrV6UzrTmhzzbKfDYL1Tj5Iu8RShNoNOK4LsrDpa2X4PiqpOnljVqU/81iYimX0VRGOHv46U9bKw=="],
+    "@wormhole-foundation/sdk-cosmwasm": ["@wormhole-foundation/sdk-cosmwasm@6.2.0", "", { "dependencies": { "@cosmjs/cosmwasm-stargate": "^0.32.0", "@cosmjs/proto-signing": "^0.32.0", "@cosmjs/stargate": "^0.32.0", "@injectivelabs/sdk-ts": "^1.14.13-beta.2", "@wormhole-foundation/sdk-connect": "6.2.0", "cosmjs-types": "^0.9.0" } }, "sha512-c1H2JLCJ1gaEPRd95xvC4tkHDABlqDSyKK92OhrlhgXl1vQiFQ7L+GLP78OyyFW2kjYVQU87UrF/PZGgezFdnw=="],
 
-    "@wormhole-foundation/sdk-cosmwasm-core": ["@wormhole-foundation/sdk-cosmwasm-core@6.1.6", "", { "dependencies": { "@cosmjs/cosmwasm-stargate": "^0.32.0", "@cosmjs/stargate": "^0.32.0", "@injectivelabs/sdk-ts": "^1.14.13-beta.2", "@wormhole-foundation/sdk-connect": "6.1.6", "@wormhole-foundation/sdk-cosmwasm": "6.1.6" } }, "sha512-+Apr52Zg/d7kXuGkK0kG/KgMQyy28nmBynrQX+oLz0ftBgjCe28NrktyqzbbcxITMeE89iDd82MTS8BuwLm0Ew=="],
+    "@wormhole-foundation/sdk-cosmwasm-core": ["@wormhole-foundation/sdk-cosmwasm-core@6.2.0", "", { "dependencies": { "@cosmjs/cosmwasm-stargate": "^0.32.0", "@cosmjs/stargate": "^0.32.0", "@injectivelabs/sdk-ts": "^1.14.13-beta.2", "@wormhole-foundation/sdk-connect": "6.2.0", "@wormhole-foundation/sdk-cosmwasm": "6.2.0" } }, "sha512-lwCl89D2M3rw4Mc3R6UFH/ImNPxtyOrML3cND/dvwvkU09WCiqeBpunwd0ElAZq/b48KvzzZpdmLOJkROuE2JQ=="],
 
-    "@wormhole-foundation/sdk-cosmwasm-ibc": ["@wormhole-foundation/sdk-cosmwasm-ibc@6.1.6", "", { "dependencies": { "@cosmjs/cosmwasm-stargate": "^0.32.0", "@cosmjs/stargate": "^0.32.0", "@injectivelabs/sdk-ts": "^1.14.13-beta.2", "@wormhole-foundation/sdk-connect": "6.1.6", "@wormhole-foundation/sdk-cosmwasm": "6.1.6", "@wormhole-foundation/sdk-cosmwasm-core": "6.1.6", "cosmjs-types": "^0.9.0" } }, "sha512-2YzXYwXsmspSSQMCWigtaIi+7qOtAAu4r7UFkOHrIT2jfvGswxXCZJELcaDSkBDbPiAxFnpw+PBYcgBXappQ8w=="],
+    "@wormhole-foundation/sdk-cosmwasm-ibc": ["@wormhole-foundation/sdk-cosmwasm-ibc@6.2.0", "", { "dependencies": { "@cosmjs/cosmwasm-stargate": "^0.32.0", "@cosmjs/stargate": "^0.32.0", "@injectivelabs/sdk-ts": "^1.14.13-beta.2", "@wormhole-foundation/sdk-connect": "6.2.0", "@wormhole-foundation/sdk-cosmwasm": "6.2.0", "@wormhole-foundation/sdk-cosmwasm-core": "6.2.0", "cosmjs-types": "^0.9.0" } }, "sha512-nHFZ/kL/VUIoe69kJ/4/xBqfTmR+c4u6zasMYPhFuD9bu9cmPiseoyH5eqbLc52rfUMoCLwVqN9bWDOWApJiOA=="],
 
-    "@wormhole-foundation/sdk-cosmwasm-tokenbridge": ["@wormhole-foundation/sdk-cosmwasm-tokenbridge@6.1.6", "", { "dependencies": { "@cosmjs/cosmwasm-stargate": "^0.32.0", "@injectivelabs/sdk-ts": "^1.14.13-beta.2", "@wormhole-foundation/sdk-connect": "6.1.6", "@wormhole-foundation/sdk-cosmwasm": "6.1.6" } }, "sha512-HaTZKOBAc4ZNOskybgdJ1P4ageCYL/Kqi5oCtjbxLNcpu/EkIzh5k/qy33LLHYPM5hlatfxXdULNGnl4PihMRA=="],
+    "@wormhole-foundation/sdk-cosmwasm-tokenbridge": ["@wormhole-foundation/sdk-cosmwasm-tokenbridge@6.2.0", "", { "dependencies": { "@cosmjs/cosmwasm-stargate": "^0.32.0", "@injectivelabs/sdk-ts": "^1.14.13-beta.2", "@wormhole-foundation/sdk-connect": "6.2.0", "@wormhole-foundation/sdk-cosmwasm": "6.2.0" } }, "sha512-ZtcVt/Oc+cG7cvngQLo0Z8K4i7mUFvvQoE4QD+vo8BjrnagPOf/uGA8MWOrUC6KMXToGVuNRywEN/X9enXiM2g=="],
 
-    "@wormhole-foundation/sdk-definitions": ["@wormhole-foundation/sdk-definitions@6.1.6", "", { "dependencies": { "@noble/curves": "^1.4.0", "@noble/hashes": "^1.3.1", "@wormhole-foundation/sdk-base": "6.1.6" } }, "sha512-pmzsBb9XlNm9DyaCj8GRXY2vB2gdnsAB4V/qckzHmAsOjYLv/6o8KV/z5fEGgUlD9o+5A/ILG4b7ZSYmNAqNyA=="],
+    "@wormhole-foundation/sdk-definitions": ["@wormhole-foundation/sdk-definitions@6.2.0", "", { "dependencies": { "@noble/curves": "^1.4.0", "@noble/hashes": "^1.3.1", "@wormhole-foundation/sdk-base": "6.2.0" } }, "sha512-E1+wwP357/3J5j7mh69MZtSYI8oYjzaP0I50knCIge5eOr7lhvEWZVOBd76smYxQXkh2E11atIM2dSreVVeq7A=="],
 
     "@wormhole-foundation/sdk-definitions-ntt": ["@wormhole-foundation/sdk-definitions-ntt@workspace:sdk/definitions"],
 
-    "@wormhole-foundation/sdk-evm": ["@wormhole-foundation/sdk-evm@6.1.6", "", { "dependencies": { "@wormhole-foundation/sdk-connect": "6.1.6", "ethers": "^6.5.1" } }, "sha512-aWnFFlz+a+KR+KwQfOn3/kzlKPVmM9scyPsyAznMbjOlg1IaKK43uZnXZdb9rGRcQK8IYQ1HJFfNjn1ClPlNag=="],
+    "@wormhole-foundation/sdk-evm": ["@wormhole-foundation/sdk-evm@6.2.0", "", { "dependencies": { "@wormhole-foundation/sdk-connect": "6.2.0", "ethers": "^6.5.1" } }, "sha512-n2lRR2SAme0givW5GeQ1Caz6a/hXKCi7PpJVeLvSww46H8fu649RFofA7ElU3YOQbo2BCn9+MG/c5D9nvXLBiQ=="],
 
-    "@wormhole-foundation/sdk-evm-cctp": ["@wormhole-foundation/sdk-evm-cctp@6.1.6", "", { "dependencies": { "@wormhole-foundation/sdk-connect": "6.1.6", "@wormhole-foundation/sdk-evm": "6.1.6", "@wormhole-foundation/sdk-evm-core": "6.1.6", "ethers": "^6.5.1" } }, "sha512-TRTjmrXmgut0mnK8mXYc9n9cO/FbC5hsnH1dyGkusV7CfexHUdXneMNUHGrlRat7M0jEZ0Xc9oU3mit18m7CIA=="],
+    "@wormhole-foundation/sdk-evm-cctp": ["@wormhole-foundation/sdk-evm-cctp@6.2.0", "", { "dependencies": { "@wormhole-foundation/sdk-connect": "6.2.0", "@wormhole-foundation/sdk-evm": "6.2.0", "@wormhole-foundation/sdk-evm-core": "6.2.0", "ethers": "^6.5.1" } }, "sha512-opClD7GUwu2vnPFWaquSVwBMexFL+8Oa1vB76OhLrWHD70HvhjR2KXO8DFlVpmT3WK/ce8wt6/ngLGrZ5GUZcQ=="],
 
-    "@wormhole-foundation/sdk-evm-core": ["@wormhole-foundation/sdk-evm-core@6.1.6", "", { "dependencies": { "@wormhole-foundation/sdk-connect": "6.1.6", "@wormhole-foundation/sdk-evm": "6.1.6", "ethers": "^6.5.1" } }, "sha512-j4i1vYc44W1GdC/CEdPdvX+aQUJkYca6KcA/p8gxWPgDlzxGalXPN4NK1yHlfWuVusi5vDtFfrubWDCu7OXPng=="],
+    "@wormhole-foundation/sdk-evm-core": ["@wormhole-foundation/sdk-evm-core@6.2.0", "", { "dependencies": { "@wormhole-foundation/sdk-connect": "6.2.0", "@wormhole-foundation/sdk-evm": "6.2.0", "ethers": "^6.5.1" } }, "sha512-EGIN+vmP3YNhuopRwUaDiNKBdBWTZc21ovlV4J9CDp0vbm+V76D3l2PmjTBXuY4wbOyfkP/QJi/bob4ffbtK8g=="],
 
     "@wormhole-foundation/sdk-evm-ntt": ["@wormhole-foundation/sdk-evm-ntt@workspace:evm/ts"],
 
-    "@wormhole-foundation/sdk-evm-portico": ["@wormhole-foundation/sdk-evm-portico@6.1.6", "", { "dependencies": { "@wormhole-foundation/sdk-connect": "6.1.6", "@wormhole-foundation/sdk-evm": "6.1.6", "@wormhole-foundation/sdk-evm-core": "6.1.6", "@wormhole-foundation/sdk-evm-tokenbridge": "6.1.6", "ethers": "^6.5.1" } }, "sha512-5c6DFuDtaC9sshr8clCSorc17dTQps9A5cL6S0TLuk6+y1tIiYSYJ9wWFEgf8H21KY5zYd+hrDdeKTg58VHHKw=="],
+    "@wormhole-foundation/sdk-evm-portico": ["@wormhole-foundation/sdk-evm-portico@6.2.0", "", { "dependencies": { "@wormhole-foundation/sdk-connect": "6.2.0", "@wormhole-foundation/sdk-evm": "6.2.0", "@wormhole-foundation/sdk-evm-core": "6.2.0", "@wormhole-foundation/sdk-evm-tokenbridge": "6.2.0", "ethers": "^6.5.1" } }, "sha512-cuOJmV/vzZU5vH0Y5RCmVxHex64V4R26Jtm6rVCGmNchZF39mgjv2n1rObxy2B18rHEEuJSp+iGIWux/PYTuOg=="],
 
-    "@wormhole-foundation/sdk-evm-tbtc": ["@wormhole-foundation/sdk-evm-tbtc@6.1.6", "", { "dependencies": { "@wormhole-foundation/sdk-connect": "6.1.6", "@wormhole-foundation/sdk-evm": "6.1.6", "@wormhole-foundation/sdk-evm-core": "6.1.6", "ethers": "^6.5.1" } }, "sha512-WEjBsZiBS0hUv7ida9EJeAVlCoaGxTfXB2Izz/A7mRfakByhzeXAh+CKV8o5TW2aPoJ4k/yM0IiR+WoWZj/oBw=="],
+    "@wormhole-foundation/sdk-evm-tbtc": ["@wormhole-foundation/sdk-evm-tbtc@6.2.0", "", { "dependencies": { "@wormhole-foundation/sdk-connect": "6.2.0", "@wormhole-foundation/sdk-evm": "6.2.0", "@wormhole-foundation/sdk-evm-core": "6.2.0", "ethers": "^6.5.1" } }, "sha512-bnqZ39dIJvruAVfMHTt3yhQytpP38YUWPfnKhydpt9mBpIi4eRB7kBvJL7v1e21KxaJPqPu4CgVnvikILsZPoA=="],
 
-    "@wormhole-foundation/sdk-evm-tokenbridge": ["@wormhole-foundation/sdk-evm-tokenbridge@6.1.6", "", { "dependencies": { "@wormhole-foundation/sdk-connect": "6.1.6", "@wormhole-foundation/sdk-evm": "6.1.6", "@wormhole-foundation/sdk-evm-core": "6.1.6", "ethers": "^6.5.1" } }, "sha512-fEZ+cr+vOZ5UX3Paz8WElMkLwVdz9rxOTRbQlcdcXhNVm8se1B9Ba/XY4lLOeej+90efxAzi9g45wVAf/hA4zQ=="],
+    "@wormhole-foundation/sdk-evm-tokenbridge": ["@wormhole-foundation/sdk-evm-tokenbridge@6.2.0", "", { "dependencies": { "@wormhole-foundation/sdk-connect": "6.2.0", "@wormhole-foundation/sdk-evm": "6.2.0", "@wormhole-foundation/sdk-evm-core": "6.2.0", "ethers": "^6.5.1" } }, "sha512-L2TrmW2fTwuSOU/w7b/T/cb9ABjs43YGf+LpWHKcAzM5JyzLrUiIXaPjrgG5xqWchiJcr+w4VyV5RGgmSYibrw=="],
 
     "@wormhole-foundation/sdk-examples-ntt": ["@wormhole-foundation/sdk-examples-ntt@workspace:sdk/examples"],
 
     "@wormhole-foundation/sdk-route-ntt": ["@wormhole-foundation/sdk-route-ntt@workspace:sdk/route"],
 
-    "@wormhole-foundation/sdk-solana": ["@wormhole-foundation/sdk-solana@6.1.6", "", { "dependencies": { "@coral-xyz/anchor": "0.29.0", "@coral-xyz/borsh": "0.29.0", "@solana/spl-token": "0.3.9", "@solana/web3.js": "^1.95.8", "@wormhole-foundation/sdk-connect": "6.1.6", "rpc-websockets": "^7.10.0" } }, "sha512-84w5TuimEVtNwH5qw2vgIL5lW7K/oc+lEH22fFLlS8RYSwgsQmFYyEK0bJpPGXokP3gxztz0ibpsFxKDF0ud9A=="],
+    "@wormhole-foundation/sdk-solana": ["@wormhole-foundation/sdk-solana@6.2.0", "", { "dependencies": { "@coral-xyz/anchor": "0.29.0", "@coral-xyz/borsh": "0.29.0", "@solana/spl-token": "0.3.9", "@solana/web3.js": "^1.95.8", "@wormhole-foundation/sdk-connect": "6.2.0", "rpc-websockets": "^7.10.0" } }, "sha512-mtGinxxVOHZ8DIwy1O9caTVZ37ODAZMuItKiGwzBtOWy7KcAYzUuCbaXmHdWvYNws1t7/A0cys7cuFMCZYBo8w=="],
 
-    "@wormhole-foundation/sdk-solana-cctp": ["@wormhole-foundation/sdk-solana-cctp@6.1.6", "", { "dependencies": { "@coral-xyz/anchor": "0.29.0", "@solana/spl-token": "0.3.9", "@solana/web3.js": "^1.95.8", "@wormhole-foundation/sdk-connect": "6.1.6", "@wormhole-foundation/sdk-solana": "6.1.6" } }, "sha512-JSkv22PQw74toQCoxo/44Omo8WrpJEjTFDz26wht+vqpXJEemg3mTk/Rygh5X2k+ZbLdUJjyHezgXKt/vcn2ZQ=="],
+    "@wormhole-foundation/sdk-solana-cctp": ["@wormhole-foundation/sdk-solana-cctp@6.2.0", "", { "dependencies": { "@coral-xyz/anchor": "0.29.0", "@solana/spl-token": "0.3.9", "@solana/web3.js": "^1.95.8", "@wormhole-foundation/sdk-connect": "6.2.0", "@wormhole-foundation/sdk-solana": "6.2.0" } }, "sha512-pkNaw7TVrQeOayr9szWSRLJx0whWE+wv0igkBiU9QMkouridBYHshV+oqfEHnk1FxvDP358aal0NeE8nYnb5oQ=="],
 
-    "@wormhole-foundation/sdk-solana-core": ["@wormhole-foundation/sdk-solana-core@6.1.6", "", { "dependencies": { "@coral-xyz/anchor": "0.29.0", "@coral-xyz/borsh": "0.29.0", "@solana/web3.js": "^1.95.8", "@wormhole-foundation/sdk-connect": "6.1.6", "@wormhole-foundation/sdk-solana": "6.1.6" } }, "sha512-1TYGvw/3yJCtN8ydfr4KQXSFAtxzwEyaoQE2RMChJ54oZna8tEywu7tmmeDpZGVLEYUsFawwh7YxhUczdQ48DA=="],
+    "@wormhole-foundation/sdk-solana-core": ["@wormhole-foundation/sdk-solana-core@6.2.0", "", { "dependencies": { "@coral-xyz/anchor": "0.29.0", "@coral-xyz/borsh": "0.29.0", "@solana/web3.js": "^1.95.8", "@wormhole-foundation/sdk-connect": "6.2.0", "@wormhole-foundation/sdk-solana": "6.2.0" } }, "sha512-y883WxZt3Tunal/Qv7QsIt08yVAvtM4mrLsOvPoYV6PLD+eHf9bZvxyouZvQD72YKcOBBZOYO7yTzWvudO8TTQ=="],
 
     "@wormhole-foundation/sdk-solana-ntt": ["@wormhole-foundation/sdk-solana-ntt@workspace:solana"],
 
-    "@wormhole-foundation/sdk-solana-tbtc": ["@wormhole-foundation/sdk-solana-tbtc@6.1.6", "", { "dependencies": { "@coral-xyz/anchor": "0.29.0", "@solana/spl-token": "0.3.9", "@solana/web3.js": "^1.95.8", "@wormhole-foundation/sdk-connect": "6.1.6", "@wormhole-foundation/sdk-solana": "6.1.6", "@wormhole-foundation/sdk-solana-core": "6.1.6", "@wormhole-foundation/sdk-solana-tokenbridge": "6.1.6" } }, "sha512-W2exmL77OTB21+6UiK2xHRGi03Hhb5xoXH3bbijVU3A1XNHgVpzbunDo91ATMqEDnT9y5+jj9B68W4DTLs7eag=="],
+    "@wormhole-foundation/sdk-solana-tbtc": ["@wormhole-foundation/sdk-solana-tbtc@6.2.0", "", { "dependencies": { "@coral-xyz/anchor": "0.29.0", "@solana/spl-token": "0.3.9", "@solana/web3.js": "^1.95.8", "@wormhole-foundation/sdk-connect": "6.2.0", "@wormhole-foundation/sdk-solana": "6.2.0", "@wormhole-foundation/sdk-solana-core": "6.2.0", "@wormhole-foundation/sdk-solana-tokenbridge": "6.2.0" } }, "sha512-gJZuYfscpxIVQGdZUEGsR1ALkyfSfS5iOoVmlqVUVCDG9zewHDvx5pGt8eMovdga1RKAzC9oySbzBYBtQX+1LA=="],
 
-    "@wormhole-foundation/sdk-solana-tokenbridge": ["@wormhole-foundation/sdk-solana-tokenbridge@6.1.6", "", { "dependencies": { "@coral-xyz/anchor": "0.29.0", "@solana/spl-token": "0.3.9", "@solana/web3.js": "^1.95.8", "@wormhole-foundation/sdk-connect": "6.1.6", "@wormhole-foundation/sdk-solana": "6.1.6", "@wormhole-foundation/sdk-solana-core": "6.1.6" } }, "sha512-EQcK7EXRYFWYHvcNp0+UXsVP50FpgMN5P6ml7x+8rTGpFhxsDf+uT9XcWgw+NCWRqAU66EnpZCOZ442oerKgPA=="],
+    "@wormhole-foundation/sdk-solana-tokenbridge": ["@wormhole-foundation/sdk-solana-tokenbridge@6.2.0", "", { "dependencies": { "@coral-xyz/anchor": "0.29.0", "@solana/spl-token": "0.3.9", "@solana/web3.js": "^1.95.8", "@wormhole-foundation/sdk-connect": "6.2.0", "@wormhole-foundation/sdk-solana": "6.2.0", "@wormhole-foundation/sdk-solana-core": "6.2.0" } }, "sha512-hpFC3cd7kK94a3pJ5u+yHA1RAETfokefE2/W88sppDzh5pOqJtKmEdI/cXQ7COrYLucAPvW1rO2XMDqMgMSK9A=="],
 
-    "@wormhole-foundation/sdk-stacks": ["@wormhole-foundation/sdk-stacks@6.1.6", "", { "dependencies": { "@stacks/network": "^7.0.2", "@stacks/transactions": "^7.1.0", "@wormhole-foundation/sdk-connect": "6.1.6" } }, "sha512-OqW4JCxy6uWUOCTz7NMzDzksDNcXKwN7EJxHz9zU/6BjFTDe1ew1LnccUVSahXlnbVnJqf5wYfvEm++kYHG+Qg=="],
+    "@wormhole-foundation/sdk-stacks": ["@wormhole-foundation/sdk-stacks@6.2.0", "", { "dependencies": { "@stacks/network": "^7.0.2", "@stacks/transactions": "^7.1.0", "@wormhole-foundation/sdk-connect": "6.2.0" } }, "sha512-qcnLLuD757Sm1QL//ZLa/aV2l0uU1z5Qlht5wfv87T5/gMI1ax3Fdk4CL9b507Fls+F+fWUprCk8lQ5LVEFcNw=="],
 
-    "@wormhole-foundation/sdk-stacks-core": ["@wormhole-foundation/sdk-stacks-core@6.1.6", "", { "dependencies": { "@wormhole-foundation/sdk-connect": "6.1.6", "@wormhole-foundation/sdk-stacks": "6.1.6" } }, "sha512-Kc+pgVHWVKgocClmcaFYmKaYhSFXvYrWeBIyyCkYwu4owD8gnHd/4OURgK2zlGe7TEYRde3+bTH9EFhsouRN+A=="],
+    "@wormhole-foundation/sdk-stacks-core": ["@wormhole-foundation/sdk-stacks-core@6.2.0", "", { "dependencies": { "@wormhole-foundation/sdk-connect": "6.2.0", "@wormhole-foundation/sdk-stacks": "6.2.0" } }, "sha512-wmNw9hPVPdP4pTKJ9xRhBb2rpc5sP9Pyf3K63csUkWccR9Qb6dfJLihZdDpBS0FFuoLwPMQCGbzsqz0a/Thy2g=="],
 
-    "@wormhole-foundation/sdk-sui": ["@wormhole-foundation/sdk-sui@6.1.6", "", { "dependencies": { "@mysten/sui": "^2.17.0", "@wormhole-foundation/sdk-connect": "6.1.6" } }, "sha512-AkbugE2SqiESHuE+QzcGbqQ9Bj0elIQnbmjhs7+65KGticuNYtZmUwbvxEplyW6QS8jQAAxaZeHc7jIA1UQsxQ=="],
+    "@wormhole-foundation/sdk-sui": ["@wormhole-foundation/sdk-sui@6.2.0", "", { "dependencies": { "@mysten/sui": "^2.17.0", "@wormhole-foundation/sdk-connect": "6.2.0" } }, "sha512-inHCpuOyRENQ+GMiOjfLTW1Vnal3i2MO7TnepOnPsTAu5Q4UKQ42kFFEsU8Sa/SkeVyD16TmaYC/UxDuBIxK5A=="],
 
-    "@wormhole-foundation/sdk-sui-cctp": ["@wormhole-foundation/sdk-sui-cctp@6.1.6", "", { "dependencies": { "@mysten/sui": "^2.17.0", "@wormhole-foundation/sdk-connect": "6.1.6", "@wormhole-foundation/sdk-sui": "6.1.6" } }, "sha512-MI5Rmjm1jcYg5IG18r2S27JGzCz30IbZh26sMXw9qSkXXXAVxCJ+EOk1LNLqHkUf8f7qSbRQVhnt+EdfkUHC1w=="],
+    "@wormhole-foundation/sdk-sui-cctp": ["@wormhole-foundation/sdk-sui-cctp@6.2.0", "", { "dependencies": { "@mysten/sui": "^2.17.0", "@wormhole-foundation/sdk-connect": "6.2.0", "@wormhole-foundation/sdk-sui": "6.2.0" } }, "sha512-ccfK5flbtmmtDtKzGjXAw1mCPkyI+8lzUuOcKjMpocRS7ydLMO3ae0bcUxE9JnLKb84OjSd/wfOMfxWC51DBvA=="],
 
-    "@wormhole-foundation/sdk-sui-core": ["@wormhole-foundation/sdk-sui-core@6.1.6", "", { "dependencies": { "@mysten/sui": "^2.17.0", "@wormhole-foundation/sdk-connect": "6.1.6", "@wormhole-foundation/sdk-sui": "6.1.6" } }, "sha512-xC5SAGp4au8K35WcuXNdJf9GSUrww0olHALn/Z7KGWq6dFH7OXwytJQSOZ+2CBJ2Vfye2vZ8dk6hjDXjtd4wzw=="],
+    "@wormhole-foundation/sdk-sui-core": ["@wormhole-foundation/sdk-sui-core@6.2.0", "", { "dependencies": { "@mysten/sui": "^2.17.0", "@wormhole-foundation/sdk-connect": "6.2.0", "@wormhole-foundation/sdk-sui": "6.2.0" } }, "sha512-aISOtSte2vadwv2WyjgGekOmvZFo7cM44z9NTDYBZnTyzuz+slarlEOvrO+tk5Su1UdrjWO4ElB5bOWNVmlrFg=="],
 
     "@wormhole-foundation/sdk-sui-ntt": ["@wormhole-foundation/sdk-sui-ntt@workspace:sui/ts"],
 
-    "@wormhole-foundation/sdk-sui-tokenbridge": ["@wormhole-foundation/sdk-sui-tokenbridge@6.1.6", "", { "dependencies": { "@mysten/sui": "^2.17.0", "@wormhole-foundation/sdk-connect": "6.1.6", "@wormhole-foundation/sdk-sui": "6.1.6", "@wormhole-foundation/sdk-sui-core": "6.1.6" } }, "sha512-90eaAoGKB/a2u+hRSkggWT5nzR7tR72AW5IprPT5orIo+WMMBdCl5nXONPLhNTnUxYV7G9VZBe3Qs6yWQy64lg=="],
+    "@wormhole-foundation/sdk-sui-tokenbridge": ["@wormhole-foundation/sdk-sui-tokenbridge@6.2.0", "", { "dependencies": { "@mysten/sui": "^2.17.0", "@wormhole-foundation/sdk-connect": "6.2.0", "@wormhole-foundation/sdk-sui": "6.2.0", "@wormhole-foundation/sdk-sui-core": "6.2.0" } }, "sha512-R3sYdhVTukrZzTa+3R1gLHmV4HfI8hSfOiHusgtJUAinVwwUGl43YhCjOKL5h1VL5/G8SF00h+HQ9jOg3J2uFA=="],
 
-    "@wormhole-foundation/sdk-xrpl": ["@wormhole-foundation/sdk-xrpl@6.1.6", "", { "dependencies": { "@wormhole-foundation/sdk-connect": "6.1.6", "xrpl": "^4.2.0" } }, "sha512-4yrRomC61pa3GsbahFxy5nOJlLK/6Y4o3fCkY98gvcJsMjBJGMPQRV8Fc9SEMcygU9qxnOzFuLvT0hToCV2CRA=="],
+    "@wormhole-foundation/sdk-xrpl": ["@wormhole-foundation/sdk-xrpl@6.2.0", "", { "dependencies": { "@wormhole-foundation/sdk-connect": "6.2.0", "xrpl": "^4.2.0" } }, "sha512-NIBa/d5srnRqsXvBAETpOZWYoNVIe/v7QTvjNKs1Z80L+5SZbgNKEfczZSR9Vk21nUfWdfwDeCE2JCDILwpuBw=="],
 
     "@wormhole-foundation/sdk-xrpl-ntt": ["@wormhole-foundation/sdk-xrpl-ntt@workspace:xrpl/ts"],
 
@@ -890,7 +890,7 @@
 
     "builtin-modules": ["builtin-modules@1.1.1", "", {}, "sha512-wxXCdllwGhI2kCC0MnvTGYTMvnVZTvqgypkiTI8Pa5tcz2i6VqsqwYGgqwXji+4RgCzms6EajE4IxiUH6HH8nQ=="],
 
-    "bun-types": ["bun-types@1.4.4", "", { "dependencies": { "@types/node": "*", "undici-types": "*" } }, "sha512-yjrJh5oGX7mMPKGd19YXyIjmEuj4G4zNC30bs7PM9Az7NQ3ndF3j6hbeRdvJTRQEhJ/FYQwW0a2moweEi2hMxQ=="],
+    "bun-types": ["bun-types@1.4.5", "", { "dependencies": { "@types/node": "*", "undici-types": "*" } }, "sha512-ECHn+9dhL3wv0G6u0+7dQvrnaimXiRDxxerYBmhTaLyJEEuvTPWk2Fye3XIf5Y++JIIiHKfQw4Z7V5D8KuiXbg=="],
 
     "c32check": ["c32check@2.0.0", "", { "dependencies": { "@noble/hashes": "^1.1.2", "base-x": "^4.0.0" } }, "sha512-rpwfAcS/CMqo0oCqDf3r9eeLgScRE3l/xHDCXhM3UyrfvIn7PrLq63uHh7yYbv8NzaZn5MVsVhIRpQ+5GZ5HyA=="],
 
